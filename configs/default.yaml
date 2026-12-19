@@ -1,0 +1,50 @@
+# ERank-Eq Strict Single-Configuration Protocol Defaults (Table 10)
+active_partition:
+  tau_0: 1.0e-2
+  c_eps: 1.0e2
+  eps_drop: 1.0e-2
+  min_tau_0: 1.0e-8
+
+prior:
+  eps_p: 1.0e-8
+  kappa: 0.25
+  delta: 0.05
+  c_max: 4.0
+  alpha_w3a16: 0.0
+  alpha_w4a8: 0.15
+
+solver:
+  eta_0: 0.25
+  lambda_mod: 0.25
+  omega_mode: "equal"          # "equal" (1/N_act), "token", or "sensitivity"
+  backtrack_shrink: 0.5
+  backtrack_grow: 1.25
+  gamma_cap: 10.0
+  eps_J: 1.0e-5
+  eps_KKT: 1.0e-3
+  eps_D: 1.0e-4
+  K_max: 100
+
+quantization:
+  w3a16:
+    w_bits: 3
+    a_bits: 16
+    group_size: 128
+    sym: false
+  w4a8:
+    w_bits: 4
+    a_bits: 8
+    group_size: -1             # per-channel weight, per-token activation
+    sym: true
+  gptq_lambda_0: 0.01
+  cwe_grid_size: 20
+
+calibration:
+  num_samples: 128
+  seeds: [42, 123, 2026]
+  default_dataset: "ChartQA128"
+
+models:
+  qwen2_vl_7b: "Qwen/Qwen2-VL-7B-Instruct"
+  internvl2_8b: "OpenGVLab/InternVL2-8B"
+  llava_ov_7b: "llava-hf/llava-onevision-qwen2-7b-ov-hf"
