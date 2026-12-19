@@ -1,0 +1,7 @@
+{
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "cuda": "13.0",
+  "gpu": "NVIDIA L4"
+}

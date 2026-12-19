@@ -1,0 +1,53 @@
+{
+  "qwen2_vl_7b": {
+    "qig_total_calib_min": 14.121408243099996,
+    "erank_extra_time_s": 1060.3761193659957,
+    "erank_extra_time_pct": 125.14994976794858,
+    "peak_extra_mem_d_mb": 1029.181640625,
+    "peak_extra_mem_dff_gb": 6.487758159637451,
+    "infer_base": {
+      "ttft_ms": 633.0021011995996,
+      "decode_tok_s": 48.10521317207212,
+      "serving_mem_gb": 9.975009441375732
+    },
+    "infer_ours": {
+      "ttft_ms": 634.6781033997104,
+      "decode_tok_s": 31.48739775649822,
+      "serving_mem_gb": 9.975009441375732
+    }
+  },
+  "llava_ov_7b": {
+    "qig_total_calib_min": 20.338538289866666,
+    "erank_extra_time_s": 539.9279409310002,
+    "erank_extra_time_pct": 44.24506268476615,
+    "peak_extra_mem_d_mb": 2894.22314453125,
+    "peak_extra_mem_dff_gb": 7.061127662658691,
+    "infer_base": {
+      "ttft_ms": 992.8946505991917,
+      "decode_tok_s": 31.26320220748672,
+      "serving_mem_gb": 9.772883415222168
+    },
+    "infer_ours": {
+      "ttft_ms": 1002.0419158005097,
+      "decode_tok_s": 10.81503794397997,
+      "serving_mem_gb": 9.769832611083984
+    }
+  },
+  "internvl2_8b": {
+    "qig_total_calib_min": 9.334471840033318,
+    "erank_extra_time_s": 522.2511855010089,
+    "erank_extra_time_pct": 93.24776563882962,
+    "peak_extra_mem_d_mb": 596.40673828125,
+    "peak_extra_mem_dff_gb": 3.548306465148926,
+    "infer_base": {
+      "ttft_ms": 507.6859916007379,
+      "decode_tok_s": 2.5888330867246614,
+      "serving_mem_gb": 9.756935119628906
+    },
+    "infer_ours": {
+      "ttft_ms": 508.9125642014551,
+      "decode_tok_s": 2.589394720522661,
+      "serving_mem_gb": 9.756935119628906
+    }
+  }
+}
