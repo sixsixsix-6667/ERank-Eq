@@ -3,8 +3,6 @@
 Official implementation and experimental reproduction suite for the manuscript:
 
 > **ERank-Eq: Convex Effective-Rank and Modality-Regularized Calibration Weight Optimization for Post-Training Quantization of Large Vision-Language Models**  
-> Yi Yao, Junchen Liu\*, Xiaoming Du, Haoyang Dong, Mingwei Sun  
-> Unmanned Systems & Intelligent Engineering College, Army Engineering University of PLA, Nanjing, 210007, Jiangsu, China
 
 ## Overview
 
